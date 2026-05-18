@@ -1,0 +1,58 @@
+export const studentGovPortals = [
+  {
+    id: 'nsp-gov',
+    title: 'National Scholarship Portal',
+    description: 'Apply for central & state government scholarships.',
+    url: 'https://scholarships.gov.in/',
+    ministry: 'Ministry of Education',
+  },
+  {
+    id: 'digilocker-gov',
+    title: 'DigiLocker',
+    description: 'Store marksheets, certificates and IDs digitally.',
+    url: 'https://www.digilocker.gov.in/',
+    ministry: 'MeitY',
+  },
+  {
+    id: 'swayam',
+    title: 'SWAYAM',
+    description: 'Free online courses from top Indian universities.',
+    url: 'https://swayam.gov.in/',
+    ministry: 'Ministry of Education',
+  },
+  {
+    id: 'nptel',
+    title: 'NPTEL',
+    description: 'IIT/IISc video courses with optional certification.',
+    url: 'https://nptel.ac.in/',
+    ministry: 'MHRD',
+  },
+  {
+    id: 'umang-student',
+    title: 'UMANG',
+    description: 'Access student and citizen services in one app.',
+    url: 'https://web.umang.gov.in/',
+    ministry: 'MeitY',
+  },
+  {
+    id: 'ssc-student',
+    title: 'SSC',
+    description: 'Staff Selection Commission exams and notifications.',
+    url: 'https://ssc.nic.in/',
+    ministry: 'SSC',
+  },
+  {
+    id: 'upsc-student',
+    title: 'UPSC',
+    description: 'Civil services and other Union commission exams.',
+    url: 'https://upsc.gov.in/',
+    ministry: 'UPSC',
+  },
+  {
+    id: 'rrb',
+    title: 'Railway Recruitment',
+    description: 'RRB notifications for railway jobs across India.',
+    url: 'https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&id=0,7,128',
+    ministry: 'Indian Railways',
+  },
+]
